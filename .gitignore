@@ -1,0 +1,11 @@
+# Old copy of the project
+/AI_Assignment/
+
+# Python and Jupyter temporary files
+__pycache__/
+.ipynb_checkpoints/
+.gradio/
+.venv/
+
+# Never upload keys
+.env

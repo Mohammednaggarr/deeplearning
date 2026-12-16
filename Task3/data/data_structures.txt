@@ -1,0 +1,44 @@
+Lists
+A Python list is an ordered collection of items. A list can store different types of values, and it can contain duplicate values. Lists are changeable, which means you can add, remove, or change items after the list is created.
+
+
+Creating a List
+You create a Python list by writing items inside square brackets, separated by commas. Example: fruits = ["apple", "banana", "orange"]. You can create an empty list with two square brackets: fruits = [].
+
+
+Reading List Items
+Every item in a Python list has a position called an index. The first index is 0. Example: fruits[0] gives the first item, and fruits[-1] gives the last item. Use len(fruits) to get the number of items in the list.
+
+
+Changing a List
+Use append() to add an item to the end of a Python list, for example: fruits.append("mango"). Use remove() to delete an item by its value, for example: fruits.remove("apple"). You can change an item by its index, for example: fruits[0] = "grape". Use sort() to put the items in order.
+
+
+Dictionaries
+A Python dictionary stores data as pairs of keys and values. Each key is unique and is used to find its value. Dictionaries are changeable, and they are useful when you want to look up information by a name instead of a position.
+
+
+Creating a Dictionary
+You create a Python dictionary with curly braces. Write each key, then a colon, then its value. Example: student = {"name": "Omar", "age": 20}. You can create an empty dictionary with two curly braces: student = {}.
+
+
+Using a Dictionary
+Read a dictionary value by writing its key inside square brackets, for example: student["name"]. Add or change a value in the same way, for example: student["grade"] = "A". Use get() to read a key safely, for example: student.get("city") returns None if the key is missing.
+
+
+Looping Through a Dictionary
+Use the items() method to loop through the keys and values of a Python dictionary. Example:
+for key, value in student.items():
+    print(key, value)
+
+
+Tuples
+A Python tuple is an ordered collection of items that cannot be changed after it is created. You create a tuple with round brackets, for example: point = (10, 20). You read tuple items by index, for example: point[0] gives 10.
+
+
+Tuple With One Item
+A Python tuple with only one item needs a comma after the item, for example: single = (5,). Without the comma, Python sees a normal number and not a tuple.
+
+
+Difference Between Lists and Tuples
+The main difference between a Python list and a Python tuple is that a list can be changed, but a tuple cannot be changed. Lists use square brackets and tuples use round brackets. Use a tuple for data that should stay the same, such as the days of the week.

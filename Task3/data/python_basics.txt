@@ -1,0 +1,57 @@
+Variables
+A Python variable is a name that stores a value. You create a variable with the equals sign, for example: age = 20. You do not need to write the type of the variable, because Python finds the type by itself. You can change the value later, for example: age = 21.
+
+
+Variable Names
+A Python variable name can contain letters, numbers, and underscores. A variable name cannot start with a number and cannot contain spaces. Variable names are case-sensitive, so age and Age are two different variables. Example of a good variable name: student_name = "Sara".
+
+
+Data Types
+A data type tells Python what kind of value is stored. The basic Python data types are int for whole numbers like 5, float for decimal numbers like 3.14, str for text like "hello", and bool for True or False. You can check the data type of a value with the type() function, for example: type(5).
+
+
+Converting Data Types
+You can change a value from one data type to another in Python. Use int() to convert to a whole number, float() to convert to a decimal number, and str() to convert to text. Example: int("10") gives the number 10. The input() function always returns text, so use int() when you need a number.
+
+
+Conditions
+Conditions let a Python program make decisions. Use the if keyword to run code only when something is True. Use elif to check another condition, and use else for all other cases. Example:
+age = 18
+if age >= 18:
+    print("Adult")
+else:
+    print("Child")
+
+
+Comparison Operators
+Python conditions use comparison operators. Use == for equal, != for not equal, > for greater than, < for less than, >= for greater than or equal, and <= for less than or equal. You can join conditions with the words and, or, and not. One equals sign stores a value, but two equals signs compare values.
+
+
+For Loops
+A loop repeats code in Python. Use a for loop when you want to go through a list of items or repeat code a known number of times. The range(3) function gives the numbers 0, 1, and 2. Example:
+for number in range(3):
+    print(number)
+
+
+While Loops
+A Python while loop repeats code as long as its condition is True. Change the value inside the loop, or the loop will never stop. Example:
+count = 1
+while count <= 3:
+    print(count)
+    count = count + 1
+
+
+Break and Continue
+The break keyword stops a Python loop immediately. The continue keyword skips the rest of the current step and goes to the next step of the loop. Both keywords work in for loops and while loops.
+
+
+Error Handling
+Error handling stops a Python program from crashing when an error happens. Put the code that may fail inside a try block. Put the code that handles the error inside an except block. Example:
+try:
+    number = int("abc")
+except ValueError:
+    print("Please enter a valid number")
+
+
+Finally and Common Errors
+In Python error handling, a finally block always runs, even if an error happens. Common Python errors are ValueError for a wrong value, TypeError for a wrong data type, ZeroDivisionError for dividing by zero, KeyError for a missing dictionary key, and IndexError for a list position that does not exist.

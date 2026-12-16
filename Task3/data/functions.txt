@@ -1,0 +1,55 @@
+Functions
+A Python function is a block of code that has a name and does one job. Functions help you reuse code instead of writing it again. A function runs only when you call it.
+
+
+Creating a Function
+You create a Python function with the def keyword, then the function name, round brackets, and a colon. The code inside the function must be indented. Example:
+def say_hello():
+    print("Hello")
+Call the function by writing its name with brackets: say_hello().
+
+
+Function Parameters
+A Python function can receive values called parameters. Write the parameters inside the brackets. Example:
+def greet(name):
+    print("Hello", name)
+greet("Mona")
+The value "Mona" that you send to the function is called an argument.
+
+
+Default Parameters
+A Python function parameter can have a default value. Python uses the default value when you do not send an argument. Example:
+def greet(name="friend"):
+    print("Hello", name)
+
+
+Returning a Value
+The return keyword sends a result back from a Python function. The function stops when it reaches return. If a function has no return, it gives back None. Example:
+def add(a, b):
+    return a + b
+total = add(2, 3)
+The variable total now stores 5.
+
+
+Local and Global Variables
+A variable created inside a Python function is called a local variable. A local variable can be used only inside that function. A variable created outside all functions is called a global variable.
+
+
+Object-Oriented Programming Basics
+Object-oriented programming, also called OOP, is a way to organize Python code using classes and objects. A class is a blueprint that describes something. An object is a real item created from that class. For example, Dog can be a class, and a dog named Max can be an object.
+
+
+Creating a Class
+You create a Python class with the class keyword. The __init__ method runs automatically when a new object is created. The word self means the current object. Example:
+class Dog:
+    def __init__(self, name):
+        self.name = name
+my_dog = Dog("Max")
+
+
+Attributes and Methods
+In object-oriented programming, an attribute is a variable that belongs to an object, and a method is a function that belongs to a class. Example: my_dog.name is an attribute. You call a method with a dot and brackets, for example: my_dog.bark().
+
+
+Inheritance
+Inheritance in object-oriented programming lets one Python class use the attributes and methods of another class. The first class is called the parent class, and the new class is called the child class. Example: class Puppy(Dog) means that Puppy inherits from Dog.

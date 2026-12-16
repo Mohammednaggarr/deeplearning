@@ -1,0 +1,4 @@
+Model,Average Quality,Average Time,Input Tokens,Output Tokens,Total Tokens
+openai/gpt-oss-120b,9.0,0.84,429,1043,1472
+openai/gpt-oss-20b,9.4,0.61,429,1169,1598
+qwen/qwen3.8-27b,9.6,0.63,138,659,797
