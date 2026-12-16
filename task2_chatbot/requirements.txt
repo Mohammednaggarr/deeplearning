@@ -1,0 +1,4 @@
+langchain-core==1.9.5
+langchain-google-genai==4.6.0
+python-dotenv==1.2.4
+spaces
